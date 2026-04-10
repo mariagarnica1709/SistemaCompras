@@ -16,7 +16,7 @@ function adicionar() {
     }
 
 
-
+    let imagemProduto;
     let pedido = document.querySelector("input[name = 'produto']:checked");
 
     switch (pedido.value) {
