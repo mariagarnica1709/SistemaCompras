@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malu Cookies</title>
+    <link rel="shortcut icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>🍪 Cardápio Cookies</h1>
+
+        <p>Escolha o seu produto:</p>
+
+        <div class="opcoes">
+            <label class="opcao">
+                <input type="radio" name="produto" value="100">
+                Tradicional (massa de baunilha com gotas de chocolate ao leite)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="101">
+                Nutella (massa de baunilha, com recheio de nutella e gotas de chocolate ao leite)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="102">
+                Red velvet (massa de frutas vermelhas com raspas de limão siciliano, recheio de cream cheese com limão
+                siciliano e gotas de chocolate branco)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="103">
+                Kinder Bueno (massa de baunilha, recheio especial de kinder bueno e gotas de chocolate ao leite e branco)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="104">
+                Pão de Mel (massa de pão de mel, recheio de doce de leite e gotas de chocolate ao leite)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="105">
+                Maracujá (massa de baunilha, recheio de mousse de maracujá e gotas de chocolate ao leite)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="106">
+                Pistache (massa de baunilha, recheio de creme de pistache e gotas de chocolate branco)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="107">
+                Caramelo Salgado (massa de chocolate, recheio de caramelo salgado com gotas de chocolate ao leite e flor de
+                sal)
+            </label><br>
+
+            <label class="opcao">
+                <input type="radio" name="produto" value="108">
+                "Torta de Limão" (massa de baunilha, recheio de creme de limão siciliano, pedaços de biscoff e gotas de
+                chocolate branco com raspas de limão)
+            </label>
+
+            <div class="div-quantidade">
+                <p class="quantidade">Quantidade:</p>
+                <input type="number" id="quantidade" min="1">
+            </div>
+
+            <button onclick="adicionar()">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="carrinho">
+            <h2>🛒 Carrinho</h2>
+            <p class="produto"></p>
+            <p class="valor"></p>
+            <button onclick="comprar()">Comprar</button>
+        </div>
+
+
+        <div class="pagamentoBox">
+
+            <label for="pagamento">Forma de pagamento:</label>
+
+            <select class="pagamento" id="pagamento" name="pagamento" onclick="selecionarPagamento()">
+                <option value="" disabled selected>Selecione</option>
+                <option value="dinheiro">Dinheiro</option>
+                <option value="pix">Pix</option>
+                <option value="cartaoDebito">Cartão Débito</option>
+                <option value="cartaoCredito">Cartão Crédito</option>
+            </select>
+
+            <div class="parcelasBox">
+                <p>Parcelar (até 3x):</p>
+                <input type="number" class="parcelas" min="1" max="3">
+            </div>
+
+            <button id="finalizarBtn" class="botao"  onclick="finalizar()">Finalizar Compra</button>
+
+        </div>
+
+        <div class="resultado">
+            <h3>Pedido:</h3>
+            <p id="texto-resultado"></p>
+        </div>
+    </main>
+    <footer>
+        <p class="footer">
+            © 2026 Malu Cookies - Todos os direitos reservados
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

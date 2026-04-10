@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient(360deg, #FFF8F0, #ffe6f5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+main {
+    width: 700px;
+    background-color: #f3e9df;
+    color: #B08968;
+    border-radius: 10px;
+    font-style: oblique;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+.opcoes{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+input[type="radio"]{
+    accent-color: #ffdbf1;
+}
+
+h1{
+    text-align: center;
+    font-weight: bold;
+    color: #916e54;
+    margin-bottom: 20px;
+    text-shadow: 3px 2px 5px #A47148;
+}
+
+p{
+    color: #916e54;
+    margin: 5px 0 15px 0;
+}
+
+input[type="number"]{
+    width: 98%;
+    border: none;
+    background-color: #EADBC8;
+    color: #473e33;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.div-quantidade{
+    margin-bottom: 10px;
+    margin-top: 30px;
+}
+
+.quantidade{
+    margin-bottom: 8px;
+}
+
+button{
+    width: 40%;
+    padding: 6px;
+    background-color:#EADBC8;
+    color: #6c5542;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(246, 219, 235);
+}
+
+.pagamentoBox{
+    margin-top: 30px;
+    display: none;
+}
+
+.parcelasBox{
+    display: none;
+}
+
+.pagamento{
+    width: 40%;
+    padding: 6px;
+    background-color:#EADBC8;
+    color: #6c5542;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.botao{
+    width: 100%;
+    margin: 20px 0 15px 0 ;
+    padding: 10px;
+}
+
+.resultado{
+    background-color: #ffe6f5;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 5px;
+    display: none;
+}
+
+.carrinho {
+    width: 90%;
+    margin: auto;
+    padding: 15px;
+    background: #ffe6f5;
+    border-radius: 10px;
+    margin-top: 40px;
+    display: none;
+}
+
+footer{
+    width: 100%;
+    background-color: #ffe6f5;
+    padding: 10px;
+}
+
+.footer{
+    text-align: center;
+}
+/*--marrom-principal: #6B3E26;
+  --marrom-claro: #A47148;
+  --bege: #F5E6CC;
+  --creme: #FFF3E0;
+  --chocolate: #3E2723;
+  --chocolate-escuro: #2C1B12;
+  --cacau: #4E342E;
+  --caramelo: #C68E5B;
+  --baunilha: #F8E1C4;
+  --branco: #FFF8F0;
+  --rosa: #F28AB2;
+  --marrom: #8B5E3C;
+  --creme: #FFE5B4;
+  --amarelo: #FFD166;
+  --branco: #FFFFFF;
+  --bege-claro: #FAF3E0;
+  --areia: #EADBC8;
+  --marrom-suave: #B08968;
+  --cinza-claro: #D6CCC2;
+  --branco: #FFFFFF;
